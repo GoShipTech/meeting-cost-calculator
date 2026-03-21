@@ -1,31 +1,43 @@
 # Meeting Cost Calculator
 
-**Difficulty:** JUNIOR | **GoShip Challenge**
+**Difficulty:** JUNIOR | **[GoShip Challenge](https://www.goship.tech/challenges/meeting-cost-calculator)**
 
 ## The Problem
 
-Meetings waste money. But nobody sees it because the cost is invisible. What if it wasn't?
+Meetings waste money but nobody sees it because the cost is invisible. What if you could see dollars burning in real time while people talk?
 
-## Build the Solution
+## What to Build
 
-### Requirements
-- Set attendees and average salary
-- Live ticking cost counter
-- 'Was this meeting worth it?' verdict
-- Comparison context ('cost more than...')
+Build a live meeting cost calculator. Share the link in your next meeting and watch behavior change instantly.
+
+## Requirements
+- Set number of attendees and average salary (or presets by industry)
+- Live ticking cost counter updating every second
+- Was this meeting worth it verdict at the end
+- Comparison context (this meeting cost more than your monthly Slack bill)
 - Shareable meeting receipt
-- Preset salary ranges by industry
 
-## Getting Started
+## Bonus
+- This could have been an email button that drafts it
+- Weekly meeting waste report
+- Calendar integration
+
+## Quick Start
 
 ```bash
+# Install Claude Code (if you haven't)
+curl -fsSL https://claude.ai/install.sh | bash
+
+# Clone this repo and start building
+git clone https://github.com/GoShipTech/meeting-cost-calculator.git
+cd meeting-cost-calculator
 claude
 ```
 
 Then tell Claude: *"Read the CLAUDE.md and help me build this."*
 
-Use any tech stack. AI tools encouraged.
+Use any tech stack you want. AI tools encouraged.
 
 ---
 
-*This is a [GoShip](https://www.goship.tech) challenge. Build it, get scored, prove your skills.*
+*Part of the [GoShip Shipyard](https://www.goship.tech/challenges). Build it, get scored, prove your skills.*
